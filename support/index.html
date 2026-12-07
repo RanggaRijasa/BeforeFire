@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Set up your BeforeFire sensor and alarm, troubleshoot kitchen readings, and contact the BeforeFire team.">
+  <title>BeforeFire Support</title>
+  <link rel="icon" href="../assets/beforefire-icon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="brand" href="../support/index.html" aria-label="BeforeFire support home">
+        <img src="../assets/beforefire-icon.png" width="40" height="40" alt="">
+        <span>BeforeFire</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="../support/index.html" aria-current="page">Support</a>
+        <a href="../privacy/index.html">Privacy policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="support-hero" aria-labelledby="page-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1 id="page-title">BeforeFire support</h1>
+          <p>Help with device setup, kitchen readings, and alerts.</p>
+          <a class="email-button" href="mailto:ibnuahraza@gmail.com?subject=BeforeFire%20support">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="2.25" y="4.5" width="19.5" height="15" rx="2"></rect>
+              <path d="m3.25 6 8.75 7L20.75 6"></path>
+            </svg>
+            Email support
+          </a>
+        </div>
+        <img class="hero-devices" src="../assets/beforefire-devices.webp" width="876" height="445" alt="The BeforeFire sensor beside the separate alarm unit with its red button.">
+      </div>
+    </section>
+
+    <div class="wrap reading-layout">
+      <nav class="contents" aria-labelledby="contents-heading">
+        <h2 id="contents-heading">On this page</h2>
+        <ul>
+          <li><a href="#setup">Device setup</a></li>
+          <li><a href="#readings">Readings and alerts</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="reading-column">
+        <section class="support-section" id="setup" aria-labelledby="setup-heading">
+          <h2 id="setup-heading">Device setup</h2>
+          <details open>
+            <summary>How do I set up BeforeFire?</summary>
+            <div class="answer">
+              <ol>
+                <li>Plug in your BeforeFire sensor and alarm. Have your 2.4 GHz Wi-Fi details ready and check that your installation’s BeforeFire server is running.</li>
+                <li>Open BeforeFire, tap <strong>Get Started</strong>, and follow the placement guide.</li>
+                <li>Connect the sensor first. Enter the setup code on its label, then choose your Wi-Fi network.</li>
+                <li>Connect the alarm using the PIN on its screen. When setup is complete, tap <strong>Go to Monitor</strong>.</li>
+              </ol>
+            </div>
+          </details>
+          <details>
+            <summary>Why can’t the app find my device?</summary>
+            <div class="answer">
+              <p>Keep your iPhone near the powered unit. During setup, the sensor shows a purple light and the alarm screen shows <strong>SETUP WIFI</strong>. Allow Bluetooth access for BeforeFire in iOS Settings.</p>
+              <p>If the sensor already has Wi-Fi, connect your iPhone to the same network as your BeforeFire server. In the app, open <strong>Settings</strong>, then <strong>Sensor Connection</strong>, and look under <strong>Sensors on Wi-Fi</strong>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Which code do I use?</summary>
+            <div class="answer">
+              <p>Use the eight-character code on the sensor label for sensor setup. For alarm setup, use the PIN shown on the alarm screen. If you also add a unit to Apple Home, follow Apple’s prompt for its Home setup code.</p>
+            </div>
+          </details>
+        </section>
+
+        <section class="support-section" id="readings" aria-labelledby="readings-heading">
+          <h2 id="readings-heading">Readings and alerts</h2>
+          <details>
+            <summary>Why are my readings missing?</summary>
+            <div class="answer">
+              <p>Monitor gets six readings from your own BeforeFire server. They cover stove heat, air quality, presence, room temperature, room humidity, and air pressure.</p>
+              <p>Check that the sensor has power and Wi-Fi. Connect your iPhone to the same local network as the server and allow local network access for BeforeFire in iOS Settings. If Monitor shows <strong>Unknown</strong>, it has no current kitchen condition to display.</p>
+              <p>Ask your installation operator to check that the server can reach its local message broker, Mosquitto, and that the sensor is online. If you run the server yourself, follow the <a href="https://github.com/A09Final/A09Final-Backend/blob/7407f9e514ee45b1a1565cbecae6be2c21324622/README.md#2-menyalakan-server">server setup and connection checks (in Indonesian)</a>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How do I manage phone alerts?</summary>
+            <div class="answer">
+              <p>In BeforeFire, open <strong>Settings</strong>, then <strong>Notifications</strong>. Tap <strong>Enable Notifications</strong> to allow alerts, or <strong>Open Notification Settings</strong> to change them in iOS. Critical Alerts have a separate permission.</p>
+              <p>If alerts still do not arrive, ask your operator to check that the server can reach Apple and that live push delivery is enabled. In notification test mode, the server writes the notification to its local log.</p>
+              <p>On the red alarm screen, slide <strong>Silence Phone Alarm</strong> to quiet your iPhone. The physical alarm has its own controls.</p>
+            </div>
+          </details>
+        </section>
+
+        <section class="support-section contact" id="contact" aria-labelledby="contact-heading">
+          <h2 id="contact-heading">Contact</h2>
+          <p>Email the BeforeFire team at <a href="mailto:ibnuahraza@gmail.com?subject=BeforeFire%20support">ibnuahraza@gmail.com</a>. Include your iOS version, the unit you were using, and any message the app displayed. Keep your Wi-Fi password and device setup codes private.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="../support/index.html" aria-label="BeforeFire support home">
+        <img src="../assets/beforefire-icon.png" width="30" height="30" alt=""><span>BeforeFire</span>
+      </a>
+      <nav aria-label="Footer navigation"><a href="../support/index.html" aria-current="page">Support</a><a href="../privacy/index.html">Privacy policy</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

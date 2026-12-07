@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="How BeforeFire handles kitchen sensor readings, device setup, notifications, and support requests for a self-hosted installation.">
+  <title>Privacy Policy | BeforeFire</title>
+  <link rel="icon" href="../assets/beforefire-icon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="brand" href="../support/index.html" aria-label="BeforeFire support home">
+        <img src="../assets/beforefire-icon.png" width="40" height="40" alt=""><span>BeforeFire</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="../support/index.html">Support</a>
+        <a href="../privacy/index.html" aria-current="page">Privacy policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <header class="policy-hero">
+      <div class="wrap">
+        <h1>Privacy policy</h1>
+        <p>Your BeforeFire sensor sends kitchen readings to a server run by you or the person who manages your installation.</p>
+        <p class="updated">Last updated <time datetime="2026-12-07">December 7, 2026</time></p>
+      </div>
+    </header>
+
+    <div class="wrap reading-layout">
+      <nav class="contents" aria-labelledby="contents-heading">
+        <h2 id="contents-heading">On this page</h2>
+        <ul>
+          <li><a href="#installation">Your installation</a></li>
+          <li><a href="#setup-readings">Setup and readings</a></li>
+          <li><a href="#apple">Apple services</a></li>
+          <li><a href="#retention">Storage and deletion</a></li>
+          <li><a href="#support-site">Support and this website</a></li>
+        </ul>
+      </nav>
+
+      <div class="reading-column policy">
+        <section id="installation" aria-labelledby="installation-heading">
+          <h2 id="installation-heading">Your installation</h2>
+          <p>This policy covers the BeforeFire iOS app and this support website. The app works without a BeforeFire account. A local service called Mosquitto passes sensor reports to the BeforeFire server. In the supplied configuration, sensor reports and app requests travel over the local network without transport encryption. You or your installation operator control access to these services. The BeforeFire team handles messages you send to its support inbox.</p>
+        </section>
+
+        <section id="setup-readings" aria-labelledby="setup-readings-heading">
+          <h2 id="setup-readings-heading">Setup and readings</h2>
+          <p><strong>Device setup.</strong> BeforeFire uses Bluetooth to find the sensor and alarm. It sends the Wi-Fi network name and password you enter to the unit you select. The unit saves these settings so it can reconnect.</p>
+          <p><strong>On your iPhone.</strong> The app saves connected device names, the linked sensor ID, and the server address. It keeps device setup codes in the iOS Keychain. A credential derived from the sensor setup code lets the app request readings from your server.</p>
+          <p><strong>Kitchen readings.</strong> Monitor displays stove heat, air quality, presence, room temperature, room humidity, air pressure, and the reported kitchen condition. Presence indicates whether the sensor detected someone nearby. A sensor report can also include the measurement time, how long nobody was detected, an estimated carbon dioxide level, and details about the sensor’s assessment or unavailable readings.</p>
+        </section>
+
+        <section id="apple" aria-labelledby="apple-heading">
+          <h2 id="apple-heading">Apple services</h2>
+          <p><strong>Phone alerts.</strong> Through your server, the app asks the sensor to save your iPhone’s notification token. The sensor includes registered phone tokens in its alert reports. To deliver an alert, the server sends Apple Push Notification service the delivery token, alert text, sensor and alert IDs, time, kitchen condition, and an optional condition score. The alert can appear on your Lock Screen.</p>
+          <p><strong>Live Activities and the widget.</strong> These features use separate delivery tokens linked to an installation ID on your server. Live Activity updates can start, update, or end the alarm display. A widget notification asks the widget to refresh. The widget then reads the kitchen status from your server.</p>
+          <p><strong>Apple Home.</strong> If you choose to add an accessory to Apple Home, iOS asks you to select a home and can use the camera to scan its setup code. You can manage the accessory in the Home app. <a href="https://www.apple.com/legal/privacy/en-ww/">Apple Privacy Policy</a></p>
+        </section>
+
+        <section id="retention" aria-labelledby="retention-heading">
+          <h2 id="retention-heading">Storage and deletion</h2>
+          <p><strong>Latest readings.</strong> Each new report replaces that sensor’s previous report in server memory. In the supplied configuration, Mosquitto also keeps the latest readings and connection status on local disk. They can survive a restart and remain until replaced or cleared.</p>
+          <p><strong>Alarm and notification records.</strong> The standard setup saves installation IDs and delivery tokens in local files for Live Activities, widgets, and alarm reminders. The alarm file also keeps snooze and reminder times and any readings included with the most recent alarm. These files survive a restart. The server can keep up to 32 previous alarm IDs per sensor to finish older Live Activities.</p>
+          <p><strong>Logs and data requests.</strong> Local logs can include sensor and alert IDs, conditions, and delivery results. Notification test mode also logs the notification content and a shortened token. Your operator controls log and backup retention. Contact the operator to request access, correction, or deletion of stored readings, registrations, alarm records, logs, or backups.</p>
+          <p><strong>Disconnect a device.</strong> In BeforeFire Settings, choose <strong>Sensor Connection</strong> or <strong>Alarm Connection</strong>, then tap <strong>Disconnect Sensor</strong> or <strong>Disconnect Alarm</strong>. This removes the saved connection from the app. When you disconnect the linked sensor, the app requests removal of the phone’s alert registration and can keep credentials until the sensor confirms. The unit keeps its Wi-Fi settings. To erase records already held by the installation, contact its operator.</p>
+          <p><strong>Change permissions.</strong> You can turn off Bluetooth access, local network access, or notifications for BeforeFire in iOS Settings. When you remove the last Kitchen Status widget, the app requests removal of its widget registration. Use the Home app to remove an accessory you added there.</p>
+        </section>
+
+        <section id="support-site" aria-labelledby="support-site-heading">
+          <h2 id="support-site-heading">Support and this website</h2>
+          <p><strong>Support email.</strong> When you email the BeforeFire team, your address, message, and any attachments reach our Gmail inbox. We keep the email thread to answer your request and follow up. To ask for a copy or deletion of your correspondence, email <a href="mailto:ibnuahraza@gmail.com?subject=BeforeFire%20privacy%20request">ibnuahraza@gmail.com</a>. <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a></p>
+          <p><strong>Website visits.</strong> These pages use local images and styles and set no tracking cookies. They contain no advertising or analytics scripts. The web host receives ordinary connection information, such as an IP address and the requested page. Access logs and their retention depend on the host’s settings. For a question about this website, use the same email address.</p>
+          <p>Service providers that handle support messages or website data on our behalf must protect that information to the same standard described in this policy.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="../support/index.html" aria-label="BeforeFire support home">
+        <img src="../assets/beforefire-icon.png" width="30" height="30" alt=""><span>BeforeFire</span>
+      </a>
+      <nav aria-label="Footer navigation"><a href="../support/index.html">Support</a><a href="../privacy/index.html" aria-current="page">Privacy policy</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
